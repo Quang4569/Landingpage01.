@@ -34,9 +34,9 @@ function Brand({ light = false }) {
 }
 
 const values = [
-  { number: '01', title: 'Thiết kế tinh giản', detail: 'Đường nét hiện đại, tạo dấu ấn theo cách riêng.' },
-  { number: '02', title: 'Không gian linh hoạt', detail: 'Sẵn sàng cho những chuyến đi cùng người bạn yêu.' },
-  { number: '03', title: 'Trải nghiệm cá nhân', detail: 'Khám phá lựa chọn phù hợp với nhịp sống của bạn.' }
+  { title: 'Thiết kế tinh giản', detail: 'Đường nét hiện đại, tạo dấu ấn theo cách riêng.' },
+  { title: 'Không gian linh hoạt', detail: 'Sẵn sàng cho những chuyến đi cùng người bạn yêu.' },
+  { title: 'Trải nghiệm cá nhân', detail: 'Khám phá lựa chọn phù hợp với nhịp sống của bạn.' }
 ];
 
 function RegistrationForm() {
@@ -172,8 +172,8 @@ export default function Home() {
             <h1 id="hero-title">Mỗi hành trình<br /><i>một cảm hứng mới.</i></h1>
             <p className="hero-description">Từ những con phố quen đến những chân trời mới, mỗi chuyến đi đều xứng đáng trở nên đặc biệt.</p>
             <div className="hero-actions">
-              <a href="#dong-xe" className="button button-light">Khám phá dòng xe <Arrow diagonal /></a>
-              <a href="#lien-he" className="hero-text-link">Đăng ký lái thử <Arrow /></a>
+              <a href="#dong-xe" className="button button-light">Khám phá dòng xe</a>
+              <a href="#lien-he" className="hero-text-link">Đăng ký lái thử</a>
             </div>
           </div>
           <div className="hero-bottom container">
@@ -189,7 +189,7 @@ export default function Home() {
               <p className="overline"><span className="overline-dash" /> KHỞI ĐẦU THEO CÁCH RIÊNG</p>
               <div className="heading-grid">
                 <h2>Không chỉ là một chuyến đi.<br /><i>Đó là hành trình của bạn.</i></h2>
-                <p>Chúng tôi tin rằng điều đáng nhớ nhất không chỉ là đích đến, mà còn là cảm giác trên mỗi cung đường.</p>
+                {/*<p>Chúng tôi tin rằng điều đáng nhớ nhất không chỉ là đích đến, mà còn là cảm giác trên mỗi cung đường.</p>*/}
               </div>
             </div>
             <div className="value-grid">
@@ -207,15 +207,15 @@ export default function Home() {
         <section id="dong-xe" className="feature-section section-padding">
           <div className="container feature-layout">
             <div className="feature-copy">
-              <p className="overline"><span className="overline-dash" /> KHÁM PHÁ AURA</p>
-              <h2>Thiết kế cho<br /><i>những điều phía trước.</i></h2>
+              {/*<p className="overline"><span className="overline-dash" /> KHÁM PHÁ AURA</p>*/}
+              <h2>Thiết kế cho<br/><i>những điều phía trước.</i></h2>
               <p>Một vẻ ngoài chỉn chu, một không gian dễ chịu và sự tự do để bạn tận hưởng từng khoảnh khắc trên đường.</p>
-              <div className="model-tag"><span>AURA ONE</span><small>YOUR JOURNEY, REIMAGINED</small></div>
+              {/*<div className="model-tag"><span>AURA ONE</span><small>YOUR JOURNEY, REIMAGINED</small></div>*/}
               <a href="#lien-he" className="inline-link">Tìm hiểu &amp; tư vấn <Arrow diagonal /></a>
             </div>
             <div className="feature-image-wrap">
               <img src="/aura-road.png" alt="Mẫu xe AURA minh họa trên cung đường ven biển" loading="lazy" />
-              <div className="image-caption"><span>01 / BỘ SƯU TẬP</span><span>AURA DRIVE</span></div>
+              {/*<div className="image-caption"><span>BỘ SƯU TẬP</span><span>AURA DRIVE</span></div>*/}
             </div>
           </div>
         </section>
@@ -225,7 +225,7 @@ export default function Home() {
             <p className="overline light-overline"><span className="overline-dash" /> YOUR NEXT JOURNEY</p>
             <h2>Đi xa hơn.<br /><i>Cảm nhận nhiều hơn.</i></h2>
             <p>Mỗi hành trình là một câu chuyện. Hãy để AURA đồng hành cùng những câu chuyện tiếp theo của bạn.</p>
-            <a href="#lien-he" className="button button-outline">Bắt đầu hành trình <Arrow diagonal /></a>
+            <a href="#lien-he" className="button button-outline">Bắt đầu hành trình</a>
           </div>
           <span className="journey-giant" aria-hidden="true">AURA</span>
         </section>

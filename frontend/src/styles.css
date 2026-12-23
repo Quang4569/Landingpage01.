@@ -386,6 +386,9 @@ h2 i {
 .intro {
   background: #f7f6f1;
 }
+.intro.section-padding {
+  padding-top: 24px;
+}
 
 .overline-dash {
   display: inline-block;
@@ -410,7 +413,11 @@ h2 {
   line-height: 1.18;
   letter-spacing: -.035em;
 }
-
+.intro .heading-grid h2 {                      /* Chỉnh sửa font-family sát lại */
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
+  line-height: 1.1;
+}
 h2 i {
   color: #8b9a84;
 }
@@ -442,7 +449,6 @@ h2 i {
   gap: 25px;
   position: relative;
 }
-
 .value-number {
   font-size: 10px;
   letter-spacing: .13em;
@@ -451,9 +457,10 @@ h2 i {
 }
 
 .value-card h3 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Times New Roman", serif;
   font-size: 21px;
   font-weight: 400;
+  letter-spacing: normal;
   margin: 0 0 8px;
 }
 
@@ -487,6 +494,8 @@ h2 i {
 
 .feature-copy h2 {
   margin: 25px 0 23px;
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
 }
 
 .feature-copy>p:not(.overline) {
@@ -564,11 +573,15 @@ h2 i {
 
 .light-overline {
   color: #adbbab;
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
 }
 
 .journey-content h2 {
   margin: 24px 0 20px;
   color: #f9f8f1;
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
 }
 
 .journey-content h2 i {
@@ -616,6 +629,8 @@ h2 i {
 
 .contact-copy h2 {
   margin: 25px 0 20px;
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
 }
 
 .contact-copy>p:not(.overline) {
@@ -646,6 +661,11 @@ h2 i {
   padding: 38px 42px 28px;
   background: #fff;
   box-shadow: 0 12px 60px rgba(34, 50, 39, .05);
+  
+}
+.form-card h2 {
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
 }
 
 .form-heading {
@@ -655,15 +675,17 @@ h2 i {
   color: #829082;
   letter-spacing: .15em;
   font-weight: 750;
+  font-family: "Times New Roman", serif;
+  letter-spacing: normal;
 }
 
-.form-card h3 {
+/*.form-card h3 {
   font-family: Georgia, "Times New Roman", serif;
   margin: 28px 0 8px;
   font-size: 29px;
   font-weight: 400;
   letter-spacing: -.03em;
-}
+}*/
 
 .form-intro {
   color: #8a948b;

@@ -5,8 +5,10 @@ services:
     image: mysql:8.4
     restart: unless-stopped
     environment:
+      MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD}"
       MYSQL_DATABASE: aura_showroom
       MYSQL_USER: aura_user
+      MYSQL_PASSWORD: "${MYSQL_PASSWORD}"
       TZ: Asia/Ho_Chi_Minh
     volumes:
       - mysql_data:/var/lib/mysql
@@ -28,7 +30,7 @@ services:
       DB_PORT: 3306
       DB_NAME: aura_showroom
       DB_USER: aura_user
-      DB_PASSWORD: aura_demo_2026
+      DB_PASSWORD: "${MYSQL_PASSWORD}"               
       COOKIE_SECURE: "false"
       TZ: Asia/Ho_Chi_Minh
     depends_on:
