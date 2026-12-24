@@ -1,6 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
 import { AuthProvider } from './AuthContext.jsx';
-import AuthPage from './AuthPage.jsx';
+import AuthPage from './Login&Register.jsx';
 import Home from './Home.jsx';
 
 export default function App() {
@@ -17,3 +17,4 @@ export default function App() {
     </BrowserRouter>
   );
 }
+    // Dùng để quản lý hiển thị cho toàn bộ React.

@@ -13,7 +13,6 @@ function Logo() {
     </Link>
   );
 }
-
 export default function AuthPage({ mode }) {
   const isRegister = mode === 'register';
   const { user, checking, signIn, register } = useAuth();
@@ -27,7 +26,6 @@ export default function AuthPage({ mode }) {
     setFields((previous) => ({ ...previous, [event.target.name]: event.target.value }));
     setError('');
   }
-
   async function handleSubmit(event) {
     event.preventDefault();
     if (busy) return;
@@ -75,9 +73,9 @@ export default function AuthPage({ mode }) {
 
       <main className="auth-main">
         <div className="auth-main-inner">
-          <Link className="auth-back" to="/">← <span>Về trang chủ</span></Link>
+          <Link className="auth-back" to="/"><span>Về trang chủ</span></Link>
           <div className="auth-card">
-            <p className="overline"><span className="overline-dash" /> AURA DRIVE / TÀI KHOẢN</p>
+            <p className="overline">AURA DRIVE</p>
             <h1>{isRegister ? 'Tạo tài khoản' : 'Chào mừng trở lại'}</h1>
             <p className="auth-intro">
               {isRegister ? 'Bắt đầu hành trình của bạn cùng AURA.' : 'Đăng nhập để tiếp tục hành trình cùng AURA.'}
@@ -116,7 +114,7 @@ export default function AuthPage({ mode }) {
               <Link to={isRegister ? '/dang-nhap' : '/dang-ky'}>{isRegister ? 'Đăng nhập' : 'Đăng ký ngay'}</Link>
             </p>
           </div>
-          <p className="auth-bottom">© AURA DRIVE — LANDING PAGE MẪU</p>
+          <p className="auth-bottom">© AURA DRIVE</p>
         </div>
       </main>
     </div>

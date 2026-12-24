@@ -388,7 +388,9 @@ h2 i {
 }
 .intro.section-padding {
   padding-top: 24px;
+  padding-bottom: 10px; /* Giảm khoảng trắng phía dưới phần giới thiệu */
 }
+
 
 .overline-dash {
   display: inline-block;
@@ -482,7 +484,7 @@ h2 i {
 }
 
 .feature-section {
-  background: #eceee7;
+  background: #eceee7;        /* Thay đổi màu nền background của phần feature-section*/
 }
 
 .feature-layout {
@@ -853,7 +855,7 @@ h2 i {
   }
 
   .section-padding {
-    padding: 85px 0;
+    padding: 60px 0;
   }
 
   .main-nav {
