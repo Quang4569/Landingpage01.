@@ -253,7 +253,7 @@ export default function Home() {
             <div><Brand light /><p>Hành trình theo cách của bạn.</p></div>
             <div className="footer-nav"><a href="#gioi-thieu">Về AURA</a><a href="#dong-xe">Dòng xe</a><a href="#lien-he">Liên hệ</a></div>
           </div>
-          <div className="footer-bottom"><span>©AURA DRIVE</span></div>
+          <div className="footer-bottom"><span><b>©AURA DRIVE</b></span></div>
         </div>
       </footer>
     </div>
