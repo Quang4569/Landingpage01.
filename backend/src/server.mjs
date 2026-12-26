@@ -1,7 +1,7 @@
 import mysql from 'mysql2/promise';
 import { createApp } from './app.mjs';
 
-const port = Number(process.env.PORT || 3001);
+const port = Number(process.env.PORT || 3001); //Dấu hiệu nhận biết Node.js Backend.
 
 // Nhóm kết nối giúp API tái sử dụng các kết nối đến MySQL.
 const pool = mysql.createPool({

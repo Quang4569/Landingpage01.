@@ -78,7 +78,7 @@ export default function AuthPage({ mode }) {
             <p className="overline">AURA DRIVE</p>
             <h1>{isRegister ? 'Tạo tài khoản' : 'Chào mừng trở lại'}</h1>
             <p className="auth-intro">
-              {isRegister ? 'Bắt đầu hành trình của bạn cùng AURA.' : 'Đăng nhập để tiếp tục hành trình cùng AURA.'}
+              {isRegister ? <b>Bắt đầu hành trình của bạn cùng AURA.</b>:'Đăng nhập để tiếp tục hành trình cùng AURA.'}
             </p>
 
             {location.state?.notice && !isRegister && <div className="auth-notice" role="status">{location.state.notice}</div>}
@@ -96,7 +96,7 @@ export default function AuthPage({ mode }) {
               <label className="field">
                 <span>Mật khẩu <b>*</b></span>
                 <input name="password" type="password" value={fields.password} onChange={handleChange} placeholder={isRegister ? 'Tối thiểu 8 ký tự' : 'Nhập mật khẩu'} autoComplete={isRegister ? 'new-password' : 'current-password'} minLength="8" maxLength="72" required />
-                {isRegister && <small className="password-hint">Mật khẩu cần có ít nhất 8 ký tự.</small>}
+                {isRegister && <small className="password-hint"><b>Mật khẩu cần có ít nhất 8 ký tự.</b></small>}
               </label>
               {isRegister && (
                 <label className="field">

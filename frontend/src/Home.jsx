@@ -177,7 +177,7 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-bottom container">
-            {/*<span className="hero-slide"><span /><span>TỔNG QUAN</span></span>*/}     
+            {/*<span className="hero-slide"><span /><span>TỔNG QUAN</span></span>*/}
             {/*<span className="hero-bottom-copy">HÀNH TRÌNH BẮT ĐẦU TỪ BẠN</span>*/}
             {/*<a href="#gioi-thieu" className="scroll-cue">CUỘN ĐỂ KHÁM PHÁ <span>↓</span></a>*/}
           </div>
@@ -208,10 +208,10 @@ export default function Home() {
           <div className="container feature-layout">
             <div className="feature-copy">
               {/*<p className="overline"><span className="overline-dash" /> KHÁM PHÁ AURA</p>*/}
-              <h2>Thiết kế cho<br/><i>những điều phía trước.</i></h2>
-              <p>Một vẻ ngoài chỉn chu, một không gian dễ chịu và sự tự do để bạn tận hưởng từng khoảnh khắc trên đường.</p>
+              <h2>Thiết kế cho<br /><i>những điều phía trước.</i></h2>
+              <p><b>Một vẻ ngoài chỉnh chu, một không gian dễ chịu và sự tự do để bạn tận hưởng từng khoảnh khắc trên đường.</b></p>
               {/*<div className="model-tag"><span>AURA ONE</span><small>YOUR JOURNEY, REIMAGINED</small></div>*/}
-              <a href="#lien-he" className="inline-link">Tìm hiểu &amp; tư vấn <Arrow diagonal /></a>
+              <a href="#lien-he" className="inline-link">Tìm hiểu &amp; tư vấn</a>
             </div>
             <div className="feature-image-wrap">
               <img src="/aura-road.png" alt="Mẫu xe AURA minh họa trên cung đường ven biển" loading="lazy" />
@@ -224,7 +224,7 @@ export default function Home() {
           <div className="container journey-content">
             <p className="overline light-overline"><span className="overline-dash" /> YOUR NEXT JOURNEY</p>
             <h2>Đi xa hơn.<br /><i>Cảm nhận nhiều hơn.</i></h2>
-            <p>Mỗi hành trình là một câu chuyện. Hãy để AURA đồng hành cùng những câu chuyện tiếp theo của bạn.</p>
+            <p><b>Cùng AURA khám phá những cung đường mới và tận hưởng trọn vẹn từng khoảnh khắc.</b></p>
             <a href="#lien-he" className="button button-outline">Bắt đầu hành trình</a>
           </div>
           <span className="journey-giant" aria-hidden="true">AURA</span>
@@ -238,7 +238,7 @@ export default function Home() {
               <p>Để lại thông tin và dòng xe quan tâm để gửi yêu cầu lái thử cùng AURA.</p>
             </div>
             <div className="form-card">
-              <div className="form-heading"><span>ĐĂNG KÝ LÁI THỬ</span><span>AURA DRIVE</span></div>
+              {/*<div className="form-heading"><span>ĐĂNG KÝ LÁI THỬ</span><span>AURA DRIVE</span></div>*/}
               <h2>Hãy để lại lời nhắn.</h2>
               <p className="form-intro">Các mục đánh dấu <b>*</b> là bắt buộc.</p>
               <RegistrationForm />
